@@ -37,7 +37,7 @@ if (pitchSlider) {
     },
     {
       heading: "An emerging engineer who’s ready to learn, contribute, and grow together.",
-      copy: "Hi. I'm Alan Koh, a Computer Science student at UC San Diego with experience applying technology in a real business environment and building projects across software development and machine learning. I approach problems by understanding the need, testing ideas, and refining what doesn’t land to others. I value thoughtful, interactive collaboration, enjoy working with others to solve technical challenges, and bring curiosity and perspective from interests beyond code. Call me if you’re looking for someone who’s eager to contribute and grow with your team."
+      copy: "Hi. I'm Alan Koh, a Computer Science student at UC San Diego with experience applying technology in a real business environment and building projects across software development and machine learning. I approach problems by looking at the demands behind an idea, testing solutions, and refining what doesn’t land to those who will use it. I value thoughtful, interactive collaboration, enjoy working with others to solve technical challenges, and bring curiosity and perspective from interests beyond code. Get in touch if you’re looking for someone who’s eager to contribute and ready to grow with your team."
     }
   ];
 
