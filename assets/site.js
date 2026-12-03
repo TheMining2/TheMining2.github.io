@@ -28,12 +28,12 @@ if (pitchSlider) {
     {
       lead: "A CS student with ",
       highlight: "a dream.",
-      copy: "Hello, I'm Alan Koh. I'm a CS student at UCSD. If you need someone who can learn quickly, contribute to your team, and build software that solves problems, I’d love to connect. Others have taken the chance, so I think I'm promising."
+      copy: "Hello, I'm Alan Koh. I'm a CS student at UCSD. If you need someone who can learn quickly, contribute to your team, and build software that solves problems, I’d love to connect."
     },
     {
       lead: "Turning simple ideas into ",
       highlight: "useful software.",
-      copy: "Hello. I’m Alan, a computer science student at UCSD who enjoys turning ideas into something tangible that others can use, experience, and connect with. From modernizing NKOK’s website to building software and machine-learning projects, I'm seeking experiences that challenge me to learn, contribute, and grow as a software engineer. Others have taken the chance, will you?"
+      copy: "Hello. I’m Alan, a computer science student at UCSD who enjoys turning ideas into something tangible that others can use, experience, and connect with. From modernizing NKOK’s website to building software and machine-learning projects, I'm seeking experiences that challenge me to learn, contribute, and grow as a engineer. Others have taken the chance, will you?"
     },
     {
       lead: "Taking ideas and putting them into ",
@@ -41,9 +41,9 @@ if (pitchSlider) {
       copy: "Hi, I'm Alan Koh. I've worked to help improve a business website’s functionality, search visibility, and user experience, while also supporting day-to-day technical needs. Through individual and team projects, I’ve learned to investigate unfamiliar problems, iterate on solutions, and collaborate with others. If you need somne who will contribute to your team, learn quickly, and build solutions, reach out!"
     },
     {
-      lead: "An engineer who’s ready to ",
-      highlight: "learn, aid, and grow as one.",
-      copy: "Hi. I'm Alan Koh, a Computer Science student at UC San Diego with experience applying technology in a real business environment and building projects across software development and machine learning. I approach problems by looking at the demands behind an idea, testing solutions, and refining what doesn’t land to those who will use it. I value thoughtful, interactive collaboration, enjoy working with others to solve technical challenges, and bring curiosity and perspective from interests beyond code. Get in touch if you’re looking for someone who’s eager to contribute and ready to grow with your team."
+      lead: "Ready to ",
+      highlight: "learn, aid, and grow together.",
+      copy: "Hi! I'm Alan Koh, a Computer Science student at UC San Diego with experience applying technology in a real business environment and building projects across software development and machine learning. I approach problems by understanding the underlying needs, testing solutions, and refining what doesn’t land to those who will use it. I enjoy working with others to solve technical challenges and bring another perspective thanks to my interests beyond code. Get in touch if you’re looking for someone who’s eager to contribute and ready to grow with your team."
     }
   ];
 
